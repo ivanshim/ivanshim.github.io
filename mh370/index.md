@@ -49,7 +49,7 @@ As of 26 December 2026:
 
 The 5-metre sonar mosaics from the 2014–17 search can be downloaded without a login. These two samples each cover about 9–10 km by 11 km of seabed. They are shown as examples, not as possible wreckage.
 
-![Deep-tow sonar tile near 37.15°S 89.65°E, mostly smooth seabed crossed by survey strips](sonar-deep-tow-37s.png)
+![Deep-tow sonar tile near 37.15°S 89.65°E, mostly smooth seabed crossed by survey strips](sonar-deep-tow-sample.png)
 
 *Deep-tow side scan sonar, near 37.15°S 89.65°E*
 
