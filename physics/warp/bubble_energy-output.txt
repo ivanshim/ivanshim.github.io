@@ -1,0 +1,16 @@
+
+R = 100 m, wall 27.47 m
+  v = 0.01c  -3.008e+24 kg =     -0.504 Earths =  -0.00158 Jupiters = -1.51e-06 Suns
+  v =  0.1c  -3.008e+26 kg =      -50.4 Earths =    -0.158 Jupiters = -0.000151 Suns
+  v =  0.5c  -7.519e+27 kg =  -1.26e+03 Earths =     -3.96 Jupiters =  -0.00378 Suns
+  v =    1c  -3.008e+28 kg =  -5.04e+03 Earths =     -15.8 Jupiters =   -0.0151 Suns
+  v =    2c  -1.203e+29 kg =  -2.01e+04 Earths =     -63.4 Jupiters =   -0.0605 Suns
+
+R = 100 m, wall 0.27 m
+  v = 0.01c  -2.992e+26 kg =      -50.1 Earths =    -0.158 Jupiters = -0.000151 Suns
+  v =  0.1c  -2.992e+28 kg =  -5.01e+03 Earths =     -15.8 Jupiters =   -0.0151 Suns
+  v =  0.5c  -7.481e+29 kg =  -1.25e+05 Earths =      -394 Jupiters =    -0.376 Suns
+  v =    1c  -2.992e+30 kg =  -5.01e+05 Earths = -1.58e+03 Jupiters =     -1.51 Suns
+  v =    2c  -1.197e+31 kg =     -2e+06 Earths = -6.31e+03 Jupiters =     -6.02 Suns
+
+check: 3D sum -0.055835500, integral -0.055835500
