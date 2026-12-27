@@ -66,7 +66,7 @@ ul li a:hover {
 
 ## Science
 
-- [Searching NASA's Exoplanet Archive for Habitable Worlds](/habitable-worlds/)
+- [Searching NASA's Exoplanet Archive for Habitable Worlds](https://github.com/ivanshim/habitable-worlds)
 - [Warping Space to Other Galaxies: What the Physics Allows](https://github.com/ivanshim/warping-space)
 
 ## Links
