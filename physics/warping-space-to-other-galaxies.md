@@ -41,7 +41,7 @@ A [2026 preprint](https://arxiv.org/abs/2606.22531) describes shells that steer 
 
 **Every sampled point in the bubble wall broke all four standard energy conditions at every one of those speeds.** With the bubble at rest, the code correctly found no violations. Finer grids at 0.5c and 2c, with up to 1,864 wall points, gave the same verdict.
 
-![Cross-section of the bubble. The negative energy density forms a ring that is strongest at the sides and vanishes directly ahead and behind.](/physics/warp/bubble-energy-density.png)
+![Cross-section of the bubble. The negative energy density forms a ring that is strongest at the sides and vanishes directly ahead and behind.](/physics/warp/bubble-energy-density.png?v=1)
 
 ### How much negative energy?
 
@@ -54,7 +54,7 @@ These figures are for a bubble 100 m in radius, written as an equivalent negativ
 | 1c | 16 Jupiters | 1.5 Suns |
 | 2c | 63 Jupiters | 6 Suns |
 
-![Chart of negative mass against bubble speed for two wall thicknesses, with the masses of the Earth, Jupiter and Sun marked.](/physics/warp/negative-mass-vs-speed.png)
+![Chart of negative mass against bubble speed for two wall thicknesses, with the masses of the Earth, Jupiter and Sun marked.](/physics/warp/negative-mass-vs-speed.png?v=1)
 
 - **Slowing down doesn't fix it.** The energy needed falls with the square of the speed, but it stays negative.
 - **Thicker walls help.** The energy needed is roughly proportional to 1/thickness.
@@ -64,7 +64,7 @@ These figures are for a bubble 100 m in radius, written as an equivalent negativ
 
 A ship that accelerates at a constant 1 g, then flips halfway to slow down, needs no warp at all. It would reach Andromeda in about 29 years of ship time, while about 2.5 million years pass on Earth.
 
-![Chart of ship time against distance: 3.5 years to Proxima Centauri, 19.8 to the centre of the Milky Way, 28.6 to Andromeda and 34.6 to the Virgo Cluster.](/physics/warp/ship-time-at-1g.png)
+![Chart of ship time against distance: 3.5 years to Proxima Centauri, 19.8 to the centre of the Milky Way, 28.6 to Andromeda and 34.6 to the Virgo Cluster.](/physics/warp/ship-time-at-1g.png?v=1)
 
 The catch is fuel. Even a perfect photon rocket would need roughly 7 trillion kg of fuel for each kilogram delivered to Andromeda.
 
