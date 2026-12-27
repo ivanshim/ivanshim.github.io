@@ -64,6 +64,10 @@ ul li a:hover {
 
 - [Appliances](/appliances/)
 
+## Science
+
+- [Searching NASA's Exoplanet Archive for Habitable Worlds](/habitable-worlds/)
+
 ## Links
 
 - [Linktr.ee](https://linktr.ee/ivanshim)
